@@ -1,2 +1,0 @@
-Nuestro proyecto, en resumidas palabras, consta de un sistema en el que se debe poder agregar y eliminar productos que se venderían en un supermercado, dichos productos deben mostrarse mediante un listado. Este sistema va a ser realizado mediante CRUD. El nombre del proyecto en cuestión es Visual Gestión.
-El sistema deberá ser hecho usando el lenguaje de programación Java y la base de datos será mysql que tiene un servidor de Maria DB. El objetivo al realizar este proyecto es poder unir el front end con el back end a través de Json usando sprintboot.  
