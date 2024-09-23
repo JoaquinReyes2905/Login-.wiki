@@ -8,3 +8,5 @@ Hi, we are Visual Gestión, our project consists of a web system in charge of ad
 * Product List: The products entered will be displayed through an optimized list and can be removed whenever the user wishes.
 * User Management: The user will obtain a role and through that role he will be able to interact with the product list.
 
+Trello: https://trello.com/b/OrdozOH4/login-proyect
+
